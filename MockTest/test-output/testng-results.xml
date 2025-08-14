@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-05T12:16:18 IST" name="Default suite" finished-at="2025-08-05T12:16:18 IST" duration-ms="103">
+    <groups>
+    </groups>
+    <test started-at="2025-08-05T12:16:18 IST" name="Default test" finished-at="2025-08-05T12:16:18 IST" duration-ms="103">
+      <class name="WorkingWithAssert.working_HardAssert">
+        <test-method signature="HD()[pri:0, instance:WorkingWithAssert.working_HardAssert@293a5bf6]" started-at="2025-08-05T12:16:18 IST" name="HD" finished-at="2025-08-05T12:16:18 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HD -->
+      </class> <!-- WorkingWithAssert.working_HardAssert -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
